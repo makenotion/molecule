@@ -7,7 +7,7 @@ includes this fix.
 
 ## Build and publish
 
-Use JDK 17 or newer and Android SDK 37. Set `ANDROID_HOME` to your SDK directory.
+Use JDK 17 or newer and Android SDK 36. Set `ANDROID_HOME` to your SDK directory.
 
 ```sh
 ./gradlew :molecule-runtime:jvmTest :molecule-runtime:publishAndroidReleasePublicationToMavenLocal :molecule-runtime:publishJvmPublicationToMavenLocal :molecule-runtime:publishKotlinMultiplatformPublicationToMavenLocal

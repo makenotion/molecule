@@ -1,5 +1,5 @@
 [versions]
-compileSdk = "37"
+compileSdk = "36"
 minSdk = "23"
 
 coroutine = "1.11.0"
